@@ -1,0 +1,6 @@
+char_id,char_name,base_hp,image_path
+C001,Ironclad,80,assets/ironcladhead.webp
+C002,Silent,70,assets/silenthead.webp
+C003,Regent,75,assets/regenthead.webp
+C004,Necrobinder,66,assets/necrobinderhead.webp
+C005,Defect,75,assets/defecthead.webp

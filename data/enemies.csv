@@ -1,0 +1,18 @@
+enemy_id,enemy_name,enemy_type,enemy_base_hp,enemy_atk,image_path
+E001,Shrinker Beetle,Normal,40,7,assets/Shrinker Beetle.webp
+E002,Fuzzy Wurm Crawler,Normal,57,4,assets/Fuzzy Wurm Crawler.webp
+E003,Nibbit,Normal,46,12,assets/Nibbit.webp
+E004,Flyconid,Normal,49,11,assets/Flyconid.webp
+E005,Slithering Strangler,Normal,55,3,assets/Slithering Strangler.webp
+E006,Leaf Slime (S),Nomal,15,3,assets/Leaf Slime (S).webp
+E007,Twig Slime (S),Nomal,11,4,assets/Twig Slime (S).webp
+E008,Leaf Slime (M),Normal,35,8,assets/Leaf Slime (M).webp
+E009,Twig Slime (M),Normal,28,11,assets/Twig Slime (M).webp
+E010,Inklet,Normal,17,3,assets/Inklet.webp
+E011,Entomancer,Boss,145,21,assets/Entomancer.webp
+E012,Vantom,Boss,173,26,assets/Vantom.webp
+E013,Ceremonial Beast,Boss,252,17,assets/Ceremonial Beast.webp
+E014,Lagavulin Matriarch,Boss,222,12,assets/Lagavulin Matriarch.webp
+E015,The Insatiable,Boss,321,28,assets/The Insatiable.webp
+E016,Test Subject,Boss,600,20,assets/Test Subject.webp
+E017,Aeonglass,Boss,512,26,assets/Aeonglass.webp

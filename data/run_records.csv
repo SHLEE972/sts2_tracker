@@ -1,0 +1,3 @@
+﻿run_id,char_id,enemy_id,play_date,is_cleared,memo
+RUN001,C001,E001,2026-06-17,true,강타와 바즈라 조합으로 안정적으로 클리어
+RUN002,C002,E002,2026-06-18,false,방어 카드가 부족해 후반 화상 피해에 패배

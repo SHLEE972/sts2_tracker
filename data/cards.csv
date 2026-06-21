@@ -1,0 +1,95 @@
+﻿card_id,char_id,card_name,card_type,card_rarity,card_cost,damage,block,description,image_path
+CA001,C001,Strike_I,Attack,Starter,1,6,0,기본 타격 카드,assets/Strike_I.webp
+CA002,C001,bash,Attack,Starter,2,8,0,취약 2 디버프 적용,assets/bash.webp
+CA003,C001,Molten_Fist,Attack,Common,1,10,0,적의 취약 디버프 수치를 2배로 증가 (소멸),assets/Molten_Fist.webp
+CA004,C001,Body_Slam,Attack,Common,1,0,0,현재 방어도만큼의 피해를 줌,assets/Body_Slam.webp
+CA005,C001,Bloodletting,Skill,Common,0,0,0,체력 3을 잃고 에너지를 얻음,assets/Bloodletting.webp
+CA006,C001,Tremble,Skill,Common,1,0,0,저코스트 취약 부여 및 소멸 시너지용 스킬,assets/Tremble.webp
+CA007,C001,Defend_I,Skill,Starter,1,0,5,기본 수비 카드,assets/Defend_I.webp
+CA008,C001,Pillage,Attack,Common,1,6,0,비공격 카드를 뽑을 때까지 드로우,assets/Pillage.webp
+CA009,C001,Rampage,Attack,Uncommon,1,9,0,사용할 때마다 이번 전투 동안 피해량 5 증가,assets/Rampage.webp
+CA010,C001,Rage,Skill,Uncommon,0,0,0,이번 턴에 공격 카드를 낼 때마다 방어도 3 획득,assets/Rage.webp
+CA011,C001,Colossus,Skill,Uncommon,1,0,5,이번 턴 동안 취약 상태인 적에게 받는 피해 50% 감소,assets/Colossus.webp
+CA012,C001,Stone_Armor,Power,Uncommon,1,0,0,도금 4 획득,assets/Stone_Armor.webp
+CA013,C001,Feel_No_Pain,Power,Uncommon,1,0,0,카드가 소멸될 때마다 방어도 3 획득,assets/Feel_No_Pain.webp
+CA014,C001,Mangle,Attack,Rare,3,15,0,이번 턴 동안 대상 적의 힘을 10 감소시킴,assets/Mangle.webp
+CA015,C001,Thrash,Attack,Common,1,8,0,4의 피해를 두 번 줌,assets/Thrash.webp
+CA016,C001,Offering,Skill,Rare,0,0,0,체력을 잃고 에너지를 얻으며 카드 드로우,assets/Offering.webp
+CA017,C001,Impervious,Skill,Rare,2,0,30,대량의 방어도를 즉시 획득 (소멸),assets/Impervious.webp
+CA018,C001,Cruelty,Power,Uncommon,1,0,0,취약 상태의 적이 25%의 추가 피해를 받음,assets/Cruelty.webp
+CA019,C001,Unmovable,Power,Rare,2,0,0,매 턴 방어도를 안정적으로 수급하는 파워 카드,assets/Unmovable.webp
+CA020,C002,Neutralize,Attack,Starter,0,3,0,피해를 주고 약화 1을 부여,assets/Neutralize.webp
+CA021,C002,Strike_S,Attack,Starter,1,6,0,기본 타격 카드,assets/Strike_S.webp
+CA022,C002,Survivor,Skill,Starter,1,0,5,방어도를 얻고 카드 1장을 버림,assets/Survivor.webp
+CA023,C002,Defend_S,Skill,Starter,1,0,5,기본 수비 카드,assets/Defend_S.webp
+CA024,C002,Dagger_Spray,Attack,Common,1,4,0,모든 적에게 피해를 두 번 줌,assets/Dagger_Spray.webp
+CA025,C002,Prepared,Skill,Common,0,0,0,카드를 드로우하고 그만큼 카드를 버림,assets/Prepared.webp
+CA026,C002,Finisher,Attack,Uncommon,1,6,0,이번 턴에 사용한 공격 카드 한 장당 추가 피해,assets/Finisher.webp
+CA027,C002,Strangle,Attack,Uncommon,1,6,0,피해를 주고 다음 턴에 추가 피해를 줌,assets/Strangle.webp
+CA028,C002,Scare,Skill,Common,1,0,0,적에게 취약을 부여하는 스킬 카드,assets/Scare.webp
+CA029,C002,Mirage,Skill,Uncommon,1,0,0,적의 공격력을 깎거나 생존을 돕는 디버프 스킬,assets/Mirage.webp
+CA030,C002,Footwork,Power,Uncommon,1,0,0,민첩을 올려 모든 방어도 카드 효율 증가,assets/Footwork.webp
+CA031,C002,Accuracy,Power,Uncommon,1,0,0,단검(Dagger)류 카드의 피해량 증가,assets/Accuracy.webp
+CA032,C002,Murder,Attack,Rare,2,12,0,치명적인 피해를 주고 독이나 추가 효과 연계,assets/Murder.webp
+CA033,C002,Assassinate,Attack,Rare,3,24,0,매우 강력한 단일 대상 마무리 공격 카드,assets/Assassinate.webp
+CA034,C002,Adrenaline,Skill,Rare,0,0,0,에너지와 드로우를 동시에 주는 고효율 카드,assets/Adrenaline.webp
+CA035,C002,Burst,Skill,Rare,1,0,0,다음 스킬 카드를 복사하여 두 번 발동,assets/Burst.webp
+CA036,C002,Tools_of_the_Trade,Power,Rare,1,0,0,매 턴 시작할 때마다 카드를 추가로 드로우하고 버림,assets/Tools_of_the_Trade.webp
+CA037,C002,Accelerant,Skill,Uncommon,1,0,0,덱 순환을 가속하고 드로우를 도와주는 신규 스킬,assets/Accelerant.webp
+CA038,C003,Black_Hole,Power,Rare,1,0,0,스타를 얻거나 소비할 때마다 모든 적에게 피해,assets/Black_Hole.webp
+CA039,C003,Bundle_of_Joy,Skill,Uncommon,1,0,0,무작위 무색 카드 3장을 손패에 추가 (소멸),assets/Bundle_of_Joy.webp
+CA040,C003,Child_of_the_Stars,Power,Uncommon,1,0,0,스타를 소비할 때마다 소비한 스타당 방어도 획득,assets/Child_of_the_Stars.webp
+CA041,C003,Convergence,Skill,Rare,2,0,0,카드 보존 및 보존 카드 관련 시너지 효과 발동,assets/Convergence.webp
+CA042,C003,Defend_R,Skill,Starter,1,0,5,기본 수비 카드,assets/Defend_R.webp
+CA043,C003,Falling_Star,Attack,Common,0,8,0,스타 2개를 소비하여 피해를 주고 약화와 취약 부여,assets/Falling_Star.webp
+CA044,C003,Hegemony,Power,Rare,2,0,0,전투 중 자원 수급 및 강력한 효과를 부여하는 파워,assets/Hegemony.webp
+CA045,C003,Heirloom_Hammer,Attack,Common,1,8,0,적에게 기본 피해를 주는 공격 카드,assets/Heirloom_Hammer.webp
+CA046,C003,I Am Invincible,Skill,Uncommon,1,0,10,방어도를 얻으며 뽑을 카드 더미 맨 위일 때 자동 발동,assets/I Am Invincible.webp
+CA047,C003,Kingly_Punch,Attack,Common,1,8,0,피해를 주고 카드를 뽑을 때마다 이번 전투 동안 강해짐,assets/Kingly_Punch.webp
+CA048,C003,Know_Thy_Place,Skill,Common,0,0,0,적에게 약화 1과 취약 1을 부여 (소멸),assets/Know_Thy_Place.webp
+CA049,C003,Make_It_So,Attack,Uncommon,0,6,0,피해를 주며 한 턴에 스킬 3장 사용 시 손패로 귀환,assets/Make_It_So.webp
+CA050,C003,Manifest_Authority,Power,Uncommon,1,0,7,방어도를 얻고 무작위 무색 카드 1장을 손패에 추가,assets/Manifest_Authority.webp
+CA051,C003,Photon_Cut,Attack,Common,1,4,0,적에게 빠르게 물리 피해를 주는 공격 카드,assets/Photon_Cut.webp
+CA052,C003,Royalties,Skill,Uncommon,0,0,0,리젠트 전용 자원 또는 스킬 연계를 돕는 효과,assets/Royalties.webp
+CA053,C003,Strike_R,Attack,Starter,1,6,0,기본 타격 카드,assets/Strike_R.webp
+CA054,C003,Sword_Sage,Power,Rare,2,0,0,성검이 추가 타격을 가하도록 무기를 강화하는 파워,assets/Sword_Sage.webp
+CA055,C003,Venerate,Skill,Common,1,0,0,리젠트 고유의 스타 자원을 즉시 획득,assets/Venerate.webp
+CA056,C004,Strike_N,Attack,Starter,1,6,0,기본 타격 카드,assets/Strike_N.webp
+CA057,C004,Unleash,Attack,Starter,1,6,0,피해를 주고 리치 자원을 수급하는 기본 공격 카드,assets/Unleash.webp
+CA058,C004,Defend_N,Skill,Starter,1,0,5,기본 수비 카드,assets/Defend_N.webp
+CA059,C004,Bodyguard,Skill,Starter,1,0,0,아군 소환물을 보호하거나 방어도를 획득하는 스킬,assets/Bodyguard.webp
+CA060,C004,Reave,Attack,Common,1,0,0,적을 베어 고유 디버프를 주거나 소환물 공격을 연계,assets/Reave.webp
+CA061,C004,Snap,Attack,Common,1,0,0,빠르게 적을 타격하고 추가 드로우나 효과 연계,assets/Snap.webp
+CA062,C004,Wisp,Skill,Common,1,0,0,영혼의 불꽃을 다루어 적에게 디버프를 주는 스킬,assets/Wisp.webp
+CA063,C004,Fetch,Skill,Common,0,0,0,무덤이나 덱에서 원하는 카드를 찾아 손패로 추가,assets/Fetch.webp
+CA064,C004,Bone_Shards,Attack,Common,1,0,0,뼈 파편을 날려 적에게 피해 및 소환 시너지 발동,assets/Bone_Shards.webp
+CA065,C004,Spur,Skill,Common,1,0,0,소환물에게 버프를 주어 다음 공격을 강화,assets/Spur.webp
+CA066,C004,Putrefy,Skill,Common,1,0,0,적에게 상태이상을 부여하여 지속 피해 유도,assets/Putrefy.webp
+CA067,C004,Dredge,Skill,Common,1,0,0,덱 순환을 돕고 버려진 카드를 재활용하는 스킬,assets/Dredge.webp
+CA068,C004,Capture Spirit,Attack,Common,1,0,0,적의 영혼을 붙잡아 디버프를 주는 공격 스킬,assets/Capture Spirit.webp
+CA069,C004,Shroud,Skill,Common,1,0,0,어둠의 장막으로 아군을 숨기거나 생존력을 강화,assets/Shroud.webp
+CA070,C004,Friendship,Power,Uncommon,1,0,0,아군 소환물들과의 결속을 강화하는 파워 카드,assets/Friendship.webp
+CA071,C004,Hang,Power,Uncommon,1,10,0,교수형의 형상으로 적에게 지속적인 디버프 및 피해를 줌,assets/Hang.webp
+CA072,C004,Squeeze,Attack,Uncommon,3,25,0,대상을 강하게 압착하여 묵직한 물리 피해를 줌,assets/Squeeze.webp
+CA073,C004,Undeath,Power,Uncommon,1,0,0,불사의 힘을 통해 매 턴 이득을 취하는 파워 카드,assets/Undeath.webp
+CA074,C004,Reanimate,Skill,Uncommon,2,0,0,죽은 소환물을 즉시 부활시키거나 재소환하는 스킬,assets/Reanimate.webp
+CA075,C004,Demesne,Power,Rare,2,0,0,네크로바인더 고유의 영지를 전개하여 전투를 장악하는 파워,assets/Demesne.webp
+CA076,C004,Spirit of Ash,Skill,Rare,1,0,0,재의 혼을 부려 아군 전체에 강력한 유틸리티 효과 부여,assets/Spirit of Ash.webp
+CA077,C005,Strike_D,Attack,Starter,1,6,0,기본 타격 카드,assets/Strike_D.webp
+CA078,C005,Defend_D,Skill,Starter,1,0,5,기본 수비 카드,assets/Defend_D.webp
+CA079,C005,Dualcast,Skill,Starter,1,0,0,가장 앞에 있는 구체의 발동(Evoke) 효과를 두 번 발동,assets/Dualcast.webp
+CA080,C005,Zap,Skill,Starter,1,0,0,전기 구체 1개를 생성,assets/Zap.webp
+CA081,C005,Claw,Attack,Common,0,3,0,피해를 주며 이번 전투 동안 다른 '손톱' 카드의 피해량 영구 증가,assets/Claw.webp
+CA082,C005,Coolheaded,Skill,Common,1,0,0,방어도를 얻고 카드를 뽑으며 냉기 오주 시너지 연계,assets/Coolheaded.webp
+CA083,C005,Scrape,Attack,Common,1,7,0,피해를 주고 카드 더미를 확인하여 0코스트 카드를 손패로 추가,assets/Scrape.webp
+CA084,C005,Null,Skill,Common,1,0,6,방어도를 획득하며 특정 조건 만족 시 추가 효과 유도,assets/Null.webp
+CA085,C005,Overclock,Skill,Common,0,0,0,에너지를 즉시 얻거나 카드 드로우를 가속하는 오버클럭 스킬,assets/Overclock.webp
+CA086,C005,Chill,Skill,Uncommon,0,0,0,전투 시작 시 혹은 손패에 있을 때 냉기 구체를 생성하는 생존형 스킬,assets/Chill.webp
+CA087,C005,Loop,Power,Uncommon,1,0,0,매 턴 시작할 때마다 가장 앞에 있는 구체의 패시브 효과를 추가 발동,assets/Loop.webp
+CA088,C005,Thunder,Attack,Common,1,7,0,피해를 주며 적에게 번개를 떨어뜨리거나 전기 구체 연계 피해를 줌,assets/Thunder.webp
+CA089,C005,Shatter,Attack,Uncommon,1,8,0,대상을 강하게 타격하여 적의 방어 체계를 분쇄하는 공격 카드,assets/Shatter.webp
+CA090,C005,Flak_Cannon,Attack,Common,1,9,0,적에게 다단 히트 스타일의 방사형 피해를 주는 공격 카드,assets/Flak_Cannon.webp
+CA091,C005,Reboot,Skill,Rare,0,0,0,손패와 버린 카드 더미를 모두 덱에 넣고 셔플 후 새로 드로우,assets/Reboot.webp
+CA092,C005,Supercritical,Power,Rare,2,0,0,전투 전체를 가속시키거나 구체 슬롯을 폭발적으로 활용하는 파워,assets/Supercritical.webp
+CA093,C005,Coolant,Power,Uncommon,1,0,0,냉기 및 방어도 유지력을 상시 강화해 주는 디펙트 전용 파워 카드,assets/Coolant.webp
+CA094,C005,Spinner,Skill,Uncommon,0,0,4,방어도를 얻으며 덱의 순환 속도를 조절하는 유틸리티 스킬 카드,assets/Spinner.webp
